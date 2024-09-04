@@ -1,4 +1,5 @@
-
+Proyecto Horno
+Este proyecto cuenta con una clase Horno que simula el funcionamiento de un horno. Incluye pruebas y una base de datos que almacena información relacionada con Hornos.
 [Código de la clase Horno](https://github.com/MagaBechis/ProyectoEvidencia4/blob/main/Evidencia4.py)
 
 
